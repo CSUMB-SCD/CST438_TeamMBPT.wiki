@@ -3,9 +3,9 @@
 
 # Team:
 * Donald Dong, Product Owner / Project Manager
-   * Email: 
-   * Github:
-   * Slack: 
+   * Email: xdong@csumb.edu
+   * Github: @donaldong
+   * Slack: @donaldong
 
 * Dustin Grady, Test Manager
    * Email:
