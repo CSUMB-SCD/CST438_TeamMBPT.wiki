@@ -10,10 +10,10 @@
 
 # Dependencies and risks:
 
-# Milestones:
+`# Milestones:`
 
-## Milestone 1:
+`## Milestone 1:`
 
-## Milestone 2:
+`## Milestone 2:`
 
-## Milestone 3: 
+`## Milestone 3: `
