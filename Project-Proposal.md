@@ -3,7 +3,7 @@
 
 # Team:
 * Donald Dong, Product Owner / Project Manager
-   * Email: ddong@csumnb.edu
+   * Email: 
    * Github:
    * Slack: 
 
