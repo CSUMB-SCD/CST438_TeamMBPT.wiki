@@ -18,9 +18,9 @@
    * Slack:
 
 * Jordan Koebl, Chief Software Architect
-   * Email:
-   * Github:
-   * Slack: 
+   * Email: jkoelbl@csumb.edu
+   * Github: https://github.com/jkoelbl
+   * Slack: @Jordan Koelbl
 # Deliverables:
    * We are aiming to create a website in which members of the <programming club name here> can login to check current and upcoming events, as well as complete various coding challenges (and possibly have the results provided if time permits)
 # Motivation:
