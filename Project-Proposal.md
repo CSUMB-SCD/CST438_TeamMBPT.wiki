@@ -40,8 +40,8 @@
           their scores / challenges.
           [Google Sign-In Link](https://developers.google.com/identity/)
 
-# System Overview
-![Overview](https://lh4.googleusercontent.com/E7eilyX6v2w3at2_bbkPdlQvM7uQN3t9M4cdgQpFvjf5updzylIZSNxISxG-mfbwVjyVYcmaxOHczLPu_aAA=w2560-h1452-rw)
+   * System Overview
+        * ![Overview](https://lh4.googleusercontent.com/E7eilyX6v2w3at2_bbkPdlQvM7uQN3t9M4cdgQpFvjf5updzylIZSNxISxG-mfbwVjyVYcmaxOHczLPu_aAA=w2560-h1452-rw)
 
 # Dependencies and risks:
    * This project is fairly ambitious and may require more time than allotted in this class. Our team also has basic experience with this technology stack, which may require additional time for us to all get up to a production level of familiarity.
