@@ -26,16 +26,18 @@
 # Motivation:
    * The MBPT does not currently have a place to view current and upcoming events, and the websites that currently exist to complete these challenges are vast. We are aiming to create a centralized location in which CSUMB students can compete against one another and keep track of their score.
 # Approach and Technologies:
-   * Heroku
+   * Deployment: Heroku
         * We plan to use Heroku to host our web app so that it is easily maintained and accessible, resulting in faster 
           production time and maintenance.
-   * Python
+   * Back-end: Python
         * We will use Python for our back end and application logic. Most of us are familiar with Python so it will be 
           easier for us to jump start our project.
-   * Typescript / Angular
+   * Front-end: Typescript / Angular
         * We plan to use Angular for our front end. Although we all just learned the basics of this technology recently, 
           it is something we all can work together with.
-   * Google Sign-In
+   * Database: AWS Database Services
+        * We plan to use AWS Database to store user information and coding challenges for users to cpmle
+   * Login: Google Sign-In
         * We plan to use Google Sign-In so that users are able to log in with their CSUMB email accounts and keep track of 
           their scores / challenges.
           [Google Sign-In Link](https://developers.google.com/identity/)
