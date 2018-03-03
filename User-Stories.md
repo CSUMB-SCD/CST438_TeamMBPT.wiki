@@ -1,15 +1,27 @@
 ## 1. As a user, I should be able to log-in so that I can check my points.
 * I can use my csumb account to login into this website.
-* I can clearly see how many points do I have
-* I can check how many points did I get in the past day/week/month
+* I can click a link in the navigation bar that will lead me to my account page.
+* I can clearly see how many points I have on the page.
+* I can click a link underneath my points total that will take me to my point history.
+* I can see how many points I earned within the past day, month, or year.
 ## 2. As a user, I should be able to check other users points
 * Query data from the database and visualize the data.
-* I can see a ranked list of all the active members
-* I can check the progress of other users
-## 3. As a user, I should be able to create a blog post so that I can share my approach to some problems.
-* I can edit my post online
+* I can see a ranked list of all the active members.
+* I can check the progress of other users.
+* I can click the name of each member and it will lead me to their account page/ points page.
+* Within this page, I can see how many total points they have acquired.
+## 3. As a user, I should be able to manage a personal blog so that I can share my approach to some problems.
+* After I login and go to my account page, I can see all the blog posts that I have posted.
+* By clicking a link, it will take me to a page that will allow me to create a new blog post.
+* Once I finish writing my blog post, I can click a button that will save it to my account.
+* If I decide to delete a blog post, I can click a button next to the aforementioned post and it will be removed from my page.
+* If I need to edit a blog post, I can click a button that will allow me to edit the text of the post.
 ## 4. As a user, I should be able to tag the problems so that I can reference this problem later.
-* I can tag this problem with different categories.
+* After I login, I can click a link in the navigation bar that will take me to the list of problems.
+* If I see a problem that I would like to save, I can click a button to tag that problem.
+* A window will pop up after I tag the problem that will allow me to save it to different predetermined categories.
+* I can click a link on my account page that will take me to my saved problems.
+* If I finish a problem or decide I don't want to do it, I can click a button that will untag it.
 ## 5. As a user, I should be able to mark a problem so that I can add it into my todo list.
 * I can see a list of problem in my todo list.
 * I can sort the list by difficulty or solved ratio.
