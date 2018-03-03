@@ -17,7 +17,13 @@
 * I should be able to see if my code compiled correctly
 * I should be able to see if my code finished using a limited amount of resources (CPU time / memory)
 ## 7. As a user, I should be able to access my setting page so I can share my cool stories and profile pictures.
+* I should be able to add stories about myself
+* I should be able to link my social media accounts 
 ## 8. As an administrator, I should be able to make announcements so that all the members will receive a notification.
+* I should be able to send announcements to a group of registered users
 ## 9. As an administrator, I should be able to register new users.
+* I should be able to invite a new user by providing a register link (and/or add one manually)
 ## 10. As an administrator, I should be able to add more problems to the database.
+* I should be able to add the problem and test cases associated with the problem.
 ## 11. As an administrator, I should be able to make posts so that people will learn about the newest events in MBPT.
+* I should be able to add posts easily with an online editor.
