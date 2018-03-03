@@ -43,7 +43,7 @@
           [Google Sign-In Link](https://developers.google.com/identity/)
 
    * System Overview
-        * ![Overview](https://drive.google.com/file/d/1nczpO3Uu6yskJlbnIlKkfNS8DKWPnhr9/preview)
+        * ![Overview](https://github.com/CSUMB-SCD/CST438_TeamMBPT/blob/master/mbpt_web_overview.png)
 
 # Dependencies and risks:
    * This project is fairly ambitious and may require more time than allotted in this class. Our team also has basic experience with this technology stack, which may require additional time for us to all get up to a production level of familiarity.
